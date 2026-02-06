@@ -1,0 +1,8 @@
+<p>game-control works!</p>
+
+<div class="col-lg-12">
+  <button class="btn btn-success" (click)="onStartGame()">Start Game</button>
+  <button class="btn btn-danger" (click)="onStopGame()">Stop Game</button>
+</div>
+<app-odd [tickNumber]="oddSeconds"></app-odd>
+<app-even [tickNumber]="evenSeconds"></app-even>

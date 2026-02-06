@@ -1,0 +1,5 @@
+<form [formGroup]="todoForm" (ngSubmit)="onSubmit()">
+  <input class="inputTask" formControlName="title" placeholder="New task">
+   <input class="inputTask" formControlName="description" placeholder="Description">
+  <button class="task-button" type="submit">Add</button>
+</form>

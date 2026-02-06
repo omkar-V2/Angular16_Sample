@@ -1,0 +1,39 @@
+<div class="container">
+  <h2>Dynamic Tasker</h2>
+
+  <app-todo-form></app-todo-form>
+  <!-- Filter Checkbox -->
+  <div class="filter-container">
+    <input type="checkbox" id="filter-completed" (change)="toggleFilter()" />
+    <label for="filter-completed">Show Only Completed</label>
+  </div>
+  <ul>
+    <li *ngFor="let todo of filteredTodos">
+      <div class="todo-item">
+        <div>
+          <input
+            type="checkbox"
+            [checked]="todo.completed"
+            (change)="toggleCompletion(todo)"
+          />
+          <span [class.completed]="todo.completed"> {{ todo.title }}</span>
+        </div>
+        <div class="action-icons">
+          <i class="fas fa-pencil-alt edit-icon" (click)="editTodo(todo)"></i>
+          <i class="fas fa-eye view-icon" (click)="viewTodoDetails(todo)"></i>
+          <i class="fas fa-trash delete-icon" (click)="deleteTodo(todo)"></i>
+        </div>
+      </div>
+    </li>
+  </ul>
+
+  @if (selectedTodo) {
+    <app-todolist-item
+      [todo]="selectedTodo"
+      [isEditing]="isEditing"
+      (close)="closeModal()"
+      (save)="saveTodo($event)"
+    ></app-todolist-item>
+  }
+  
+</div>

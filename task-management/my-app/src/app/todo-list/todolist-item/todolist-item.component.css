@@ -1,0 +1,239 @@
+/* Container styles */
+.container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  border-radius: 5px;
+  background-color: #f5f7fa;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  font-family: "Arial", sans-serif;
+}
+
+/* Title styling */
+h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 36px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* Filter checkbox */
+.filter-container {
+  text-align: center;
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+
+.filter-container label {
+  font-size: smaller;
+  color: gray;
+}
+
+/* To-do list styles */
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+li {
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition:
+    background-color 0.3s,
+    box-shadow 0.3s;
+}
+
+li:hover {
+  background-color: #e6e9ef;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: #888;
+  margin-left: 10px;
+}
+
+/* Icon styles */
+.action-icons {
+  display: flex;
+  gap: 10px;
+}
+
+.edit-icon,
+.view-icon,
+.delete-icon {
+  cursor: pointer;
+  font-size: 18px;
+  color: #4a90e2;
+  transition: color 0.3s;
+}
+
+.edit-icon:hover {
+  color: #357ab8;
+}
+
+.view-icon:hover {
+  color: #357ab8;
+}
+
+.delete-icon {
+  color: #e57373;
+}
+
+.delete-icon:hover {
+  color: #d32f2f;
+}
+
+/* Modal styles */
+.modal {
+  display: block;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  width: 80%;
+  max-width: 400px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  position: relative;
+}
+
+.close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.saveButton {
+  margin-top: 10px;
+  background-color: #4caf50;
+  color: white;
+}
+
+.saveButton:hover {
+  background-color: #388e3c;
+}
+
+/* Modal overlay styling */
+.modal {
+  display: block;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Modal content styling */
+.modal-content {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  width: 90%;
+  max-width: 400px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  position: relative;
+  text-align: left;
+  font-family: "Arial", sans-serif;
+}
+
+/* Modal title */
+.modal-title {
+  font-size: 20px;
+  margin-bottom: 20px;
+  color: #333;
+  text-align: center;
+}
+
+/* Close button styling */
+.close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 20px;
+  cursor: pointer;
+  color: #888;
+  transition: color 0.3s;
+}
+
+.close:hover {
+  color: #555;
+}
+
+/* Input fields in the modal */
+.modal-input,
+.modal-select {
+  width: calc(100% - 20px);
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+/* Button styling */
+.save-button {
+  background-color: #4caf50;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s;
+  display: block;
+  margin: 0 auto;
+}
+
+.save-button:hover {
+  background-color: #388e3c;
+}
+
+/* Edit mode container */
+.edit-mode {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Responsive adjustments */
+@media (max-width: 480px) {
+  .modal-content {
+    width: 90%;
+  }
+  .modal-input,
+  .modal-select,
+  .save-button {
+    font-size: 12px;
+  }
+}

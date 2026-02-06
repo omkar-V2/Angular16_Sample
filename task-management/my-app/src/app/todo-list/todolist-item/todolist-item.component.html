@@ -1,0 +1,38 @@
+<!-- Modal for Edit and View Details -->
+<div *ngIf="selectedTodo" class="modal">
+  <div class="modal-content">
+    <span (click)="onClose()" class="close">&times;</span>
+    <h3 class="modal-title">{{ isEditing ? "Edit Task" : "Task Details" }}</h3>
+    <div *ngIf="isEditing; else viewMode" class="edit-mode">
+      <input
+        [(ngModel)]="selectedTodo.title"
+        class="input-field modal-input"
+        placeholder="Task Title"
+      />
+      <select
+        [(ngModel)]="selectedTodo.completed"
+        class="input-field modal-select"
+      >
+        <option [value]="false">Pending</option>
+        <option [value]="true">Completed</option>
+      </select>
+      <button
+        class="save-button"
+        (click)="onSave(selectedTodo.title, selectedTodo.completed)"
+      >
+        Save
+      </button>
+    </div>
+    <ng-template #viewMode>
+      <p><strong>Title:</strong> {{ selectedTodo.title }}</p>
+      <p>
+        <strong>Status:</strong>
+        {{ selectedTodo.completed ? "Completed" : "Pending" }}
+      </p>
+      <p>
+        <strong>Created Date:</strong>
+        {{ selectedTodo.createdDate | date: "medium" }}
+      </p>
+    </ng-template>
+  </div>
+</div>

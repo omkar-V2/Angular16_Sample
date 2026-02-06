@@ -1,0 +1,107 @@
+/* Container styles */
+.container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  border-radius: 5px;
+  background-color: #f5f7fa;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  font-family: 'Arial', sans-serif;
+}
+ 
+/* Title styling */
+h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 36px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+ 
+/* Filter checkbox */
+.filter-container {
+  text-align: center;
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+ 
+.filter-container label {
+  font-size: smaller;
+  color: gray;
+}
+ 
+/* To-do list styles */
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+ 
+li {
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: background-color 0.3s, box-shadow 0.3s;
+}
+ 
+li:hover {
+  background-color: #e6e9ef;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+ 
+.todo-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+ 
+.completed {
+  text-decoration: line-through;
+  color: #888;
+  margin-left: 10px;
+}
+ 
+/* Icon styles */
+.action-icons {
+  display: flex;
+  gap: 10px;
+}
+ 
+.edit-icon,
+.view-icon,
+.delete-icon {
+  cursor: pointer;
+  font-size: 18px;
+  color: #4a90e2;
+  transition: color 0.3s;
+}
+ 
+.edit-icon:hover {
+  color: #357ab8;
+}
+ 
+.view-icon:hover {
+  color: #357ab8;
+}
+ 
+.delete-icon {
+  color: #e57373;
+}
+ 
+.delete-icon:hover {
+  color: #d32f2f;
+} 
+ 
+/* Responsive adjustments */
+@media (max-width: 480px) {
+  .modal-content {
+    width: 90%;
+  }
+  .modal-input,
+  .modal-select,
+  .save-button {
+    font-size: 12px;
+  }
+}
